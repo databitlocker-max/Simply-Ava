@@ -11,6 +11,6 @@ This public repo hosts Simply Ava's finished reels so Metricool can publish them
 ## Rules
 - Only commit a reel after the owner has approved it.
 - Schedule via Metricool brand "Simply Ava" (blogId 8747930, timezone Asia/Calcutta): Facebook REEL + YouTube short.
-  Reel 1: 22:30 IST (9:00 am Pacific). Reel 2: 06:30 IST next day (5:00 pm Pacific).
+  ONE reel per day, posted at 10:00 IST (8:30 pm Pacific the evening before; Metricool's best slot for Facebook, strong for YouTube). Never two reels on the same date. Schedule one combined post to Facebook, YouTube and Instagram.
   Always: Facebook AI label (state it to the owner, set in-app if Metricool cannot), YouTube isAiGeneratedContent=true, madeForKids=false, category PEOPLE_BLOGS.
 - Never change Ava's locked look, voice or rules (see LOCK.md in the SimplyAva Claude project).
