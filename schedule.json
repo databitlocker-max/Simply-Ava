@@ -1,0 +1,38 @@
+{
+  "note": "Zapier reads this file every day at 05:30 IST and uploads the approved reel for that date to the Simply Ava YouTube channel. Add a reel only after the owner approves it. One reel per date.",
+  "youtube": [
+    {
+      "date": "2027-01-04",
+      "time_ist": "05:30",
+      "channel": "youtube",
+      "status": "approved",
+      "video": "reels/Ava_2026-12-26_croissant_FINAL.mp4",
+      "cover": "reels/Ava_2026-12-26_croissant_FINAL_cover.jpg",
+      "title": "Dangerously good picnic croissant in San Diego #Shorts",
+      "description": "Picnic with a view, and a dangerously good croissant 🥐🌤️\n\n#SanDiego #PicnicVibes #Croissant #SanDiegoLife\n✨ AI-generated character",
+      "tags": ["San Diego", "picnic", "croissant", "San Diego food", "bay view", "funny shorts", "Simply Ava"]
+    },
+    {
+      "date": "2027-01-05",
+      "time_ist": "05:30",
+      "channel": "youtube",
+      "status": "approved",
+      "video": "reels/Ava_2026-12-20_bubble_FINAL.mp4",
+      "cover": "reels/Ava_2026-12-20_bubble_FINAL_cover.jpg",
+      "title": "Giant Bubble at Balboa Park 🫧 #Shorts",
+      "description": "I'm five years old and I love it 🫧✨\n\n#SanDiego #BalboaPark #Bubbles #SanDiegoLife #InnerChild\n✨ AI-generated character",
+      "tags": ["San Diego", "Balboa Park", "giant bubble", "bubbles", "San Diego things to do", "inner child", "wholesome", "Simply Ava"]
+    },
+    {
+      "date": "2027-01-07",
+      "time_ist": "05:30",
+      "channel": "youtube",
+      "status": "approved",
+      "video": "reels/Ava_2026-12-13_wish_FINAL.mp4",
+      "cover": "reels/Ava_2026-12-13_wish_FINAL_cover.jpg",
+      "title": "One Peel, One Wish 🍊 #Shorts",
+      "description": "Peel it in one piece and you get a wish 🍊✨\n\n#SanDiego #FarmersMarket #OrangePeel #MakeAWish\n✨ AI-generated character",
+      "tags": ["San Diego", "farmers market", "orange peel", "make a wish", "orange peel wish", "wholesome", "Simply Ava"]
+    }
+  ]
+}
